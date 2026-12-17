@@ -853,4 +853,8 @@
     <string name="delete_screen_body_confirmation">Confirm or cancel.</string>
     <string name="delete_screen_cancel">Cancel</string>
     <string name="delete_screen_confirm">Confirm</string>
+
+    <!-- Home screen voice pill -->
+    <string name="voice_pill_hint">Tap to speak</string>
+    <string name="voice_pill_content_description">Voice assistant</string>
 </resources>
